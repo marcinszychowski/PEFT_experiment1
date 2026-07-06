@@ -1,0 +1,31 @@
+{
+  "accuracy": 0.445,
+  "adapter_dir": null,
+  "average_predicted_confidence": 0.5074707865715027,
+  "balanced_accuracy": 0.4735860469805424,
+  "batch_size": 2,
+  "benchmark_offset": 200,
+  "benchmark_size": 200,
+  "confusion_matrix": {
+    "false_negative": 19,
+    "false_positive": 92,
+    "true_negative": 17,
+    "true_positive": 72
+  },
+  "dataset_name": "dmedinaortiz92/protein_solubility_class",
+  "device": "mps",
+  "elapsed_seconds": 29.025701000005938,
+  "examples_per_second": 6.89044512654351,
+  "f1_label_1": 0.5647058823529412,
+  "label_counts": {
+    "0": 109,
+    "1": 91
+  },
+  "max_seq_length": 256,
+  "mode": "baseline",
+  "model_name": "facebook/esm2_t30_150M_UR50D",
+  "num_examples": 200,
+  "precision_label_1": 0.43902439024390244,
+  "recall_label_1": 0.7912087912087912,
+  "seed": 42
+}

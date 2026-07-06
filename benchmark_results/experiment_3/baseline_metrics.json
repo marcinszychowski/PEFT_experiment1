@@ -1,0 +1,305 @@
+{
+  "accuracy": 0.5025,
+  "adapter_dir": null,
+  "average_predicted_confidence": 0.5631932020187378,
+  "balanced_accuracy": 0.5,
+  "batch_size": 2,
+  "benchmark_offset": 2000,
+  "benchmark_size": 400,
+  "confusion_matrix": {
+    "false_negative": 199,
+    "false_positive": 0,
+    "true_negative": 201,
+    "true_positive": 0
+  },
+  "dataset_name": "dmedinaortiz92/protein_solubility_class",
+  "device": "mps",
+  "elapsed_seconds": 50.90249125001719,
+  "examples_per_second": 7.858161559034989,
+  "f1_label_1": 0.0,
+  "label_counts": {
+    "0": 201,
+    "1": 199
+  },
+  "max_seq_length": 256,
+  "mode": "baseline",
+  "model_name": "facebook/esm2_t30_150M_UR50D",
+  "num_examples": 400,
+  "precision_label_1": 0.0,
+  "probability_diagnostics": {
+    "label_1_probability": {
+      "count_above_0_25": 400,
+      "count_above_0_50": 0,
+      "count_above_0_75": 0,
+      "max": 0.4656730592250824,
+      "mean": 0.4368067979812622,
+      "min": 0.4106990396976471,
+      "p05": 0.42331714630126954,
+      "p25": 0.43087974935770035,
+      "p50": 0.43669289350509644,
+      "p75": 0.44268912076950073,
+      "p95": 0.44987797141075136
+    }
+  },
+  "recall_label_1": 0.0,
+  "seed": 42,
+  "threshold_max": 0.6,
+  "threshold_min": 0.35,
+  "threshold_step": 0.01,
+  "threshold_sweep": {
+    "best_balanced_accuracy": {
+      "accuracy": 0.5475,
+      "balanced_accuracy": 0.5468261706542663,
+      "f1_label_1": 0.4753623188405797,
+      "precision_label_1": 0.5616438356164384,
+      "predicted_label_1_count": 146,
+      "recall_label_1": 0.4120603015075377,
+      "threshold": 0.44
+    },
+    "best_f1": {
+      "accuracy": 0.4975,
+      "balanced_accuracy": 0.5,
+      "f1_label_1": 0.664440734557596,
+      "precision_label_1": 0.4975,
+      "predicted_label_1_count": 400,
+      "recall_label_1": 1.0,
+      "threshold": 0.35
+    },
+    "thresholds": [
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.664440734557596,
+        "precision_label_1": 0.4975,
+        "predicted_label_1_count": 400,
+        "recall_label_1": 1.0,
+        "threshold": 0.35
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.664440734557596,
+        "precision_label_1": 0.4975,
+        "predicted_label_1_count": 400,
+        "recall_label_1": 1.0,
+        "threshold": 0.36
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.664440734557596,
+        "precision_label_1": 0.4975,
+        "predicted_label_1_count": 400,
+        "recall_label_1": 1.0,
+        "threshold": 0.37
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.664440734557596,
+        "precision_label_1": 0.4975,
+        "predicted_label_1_count": 400,
+        "recall_label_1": 1.0,
+        "threshold": 0.38
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.664440734557596,
+        "precision_label_1": 0.4975,
+        "predicted_label_1_count": 400,
+        "recall_label_1": 1.0,
+        "threshold": 0.39
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.664440734557596,
+        "precision_label_1": 0.4975,
+        "predicted_label_1_count": 400,
+        "recall_label_1": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.664440734557596,
+        "precision_label_1": 0.4975,
+        "predicted_label_1_count": 400,
+        "recall_label_1": 1.0,
+        "threshold": 0.41
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.4998749968749219,
+        "f1_label_1": 0.6587436332767402,
+        "precision_label_1": 0.49743589743589745,
+        "predicted_label_1_count": 390,
+        "recall_label_1": 0.9748743718592965,
+        "threshold": 0.42
+      },
+      {
+        "accuracy": 0.4725,
+        "balanced_accuracy": 0.4738993474836871,
+        "f1_label_1": 0.5870841487279844,
+        "precision_label_1": 0.4807692307692308,
+        "predicted_label_1_count": 312,
+        "recall_label_1": 0.7537688442211056,
+        "threshold": 0.43
+      },
+      {
+        "accuracy": 0.5475,
+        "balanced_accuracy": 0.5468261706542663,
+        "f1_label_1": 0.4753623188405797,
+        "precision_label_1": 0.5616438356164384,
+        "predicted_label_1_count": 146,
+        "recall_label_1": 0.4120603015075377,
+        "threshold": 0.44
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5177379434485863,
+        "f1_label_1": 0.11926605504587157,
+        "precision_label_1": 0.6842105263157895,
+        "predicted_label_1_count": 19,
+        "recall_label_1": 0.06532663316582915,
+        "threshold": 0.45
+      },
+      {
+        "accuracy": 0.4975,
+        "balanced_accuracy": 0.49502487562189057,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 2,
+        "recall_label_1": 0.0,
+        "threshold": 0.46
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.47
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.48
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.49
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.51
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.52
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.53
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.54
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.55
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.56
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.57
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.58
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.59
+      },
+      {
+        "accuracy": 0.5025,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.6
+      }
+    ]
+  }
+}

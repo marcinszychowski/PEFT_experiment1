@@ -1,0 +1,149 @@
+{
+  "accuracy": 0.52,
+  "adapter_dir": null,
+  "average_predicted_confidence": 0.5155444145202637,
+  "balanced_accuracy": 0.500534188034188,
+  "batch_size": 2,
+  "benchmark_offset": 1000,
+  "benchmark_size": 300,
+  "confusion_matrix": {
+    "false_negative": 2,
+    "false_positive": 142,
+    "true_negative": 2,
+    "true_positive": 154
+  },
+  "dataset_name": "dmedinaortiz92/protein_solubility_class",
+  "device": "mps",
+  "elapsed_seconds": 37.00118924997514,
+  "examples_per_second": 8.107847506555524,
+  "f1_label_1": 0.6814159292035399,
+  "label_counts": {
+    "0": 144,
+    "1": 156
+  },
+  "max_seq_length": 256,
+  "mode": "baseline",
+  "model_name": "facebook/esm2_t30_150M_UR50D",
+  "num_examples": 300,
+  "precision_label_1": 0.5202702702702703,
+  "probability_diagnostics": {
+    "label_1_probability": {
+      "count_above_0_25": 300,
+      "count_above_0_50": 296,
+      "count_above_0_75": 0,
+      "max": 0.5319021344184875,
+      "mean": 0.5155269503593445,
+      "min": 0.4986215829849243,
+      "p05": 0.504895755648613,
+      "p25": 0.5119400322437286,
+      "p50": 0.515378475189209,
+      "p75": 0.5193941444158554,
+      "p95": 0.5256281673908234
+    }
+  },
+  "recall_label_1": 0.9871794871794872,
+  "seed": 42,
+  "threshold_sweep": {
+    "best_balanced_accuracy": {
+      "accuracy": 0.52,
+      "balanced_accuracy": 0.500534188034188,
+      "f1_label_1": 0.6814159292035399,
+      "precision_label_1": 0.5202702702702703,
+      "predicted_label_1_count": 296,
+      "recall_label_1": 0.9871794871794872,
+      "threshold": 0.5
+    },
+    "best_f1": {
+      "accuracy": 0.52,
+      "balanced_accuracy": 0.5,
+      "f1_label_1": 0.6842105263157895,
+      "precision_label_1": 0.52,
+      "predicted_label_1_count": 300,
+      "recall_label_1": 1.0,
+      "threshold": 0.1
+    },
+    "thresholds": [
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.6842105263157895,
+        "precision_label_1": 0.52,
+        "predicted_label_1_count": 300,
+        "recall_label_1": 1.0,
+        "threshold": 0.1
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.6842105263157895,
+        "precision_label_1": 0.52,
+        "predicted_label_1_count": 300,
+        "recall_label_1": 1.0,
+        "threshold": 0.2
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.6842105263157895,
+        "precision_label_1": 0.52,
+        "predicted_label_1_count": 300,
+        "recall_label_1": 1.0,
+        "threshold": 0.3
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.6842105263157895,
+        "precision_label_1": 0.52,
+        "predicted_label_1_count": 300,
+        "recall_label_1": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.500534188034188,
+        "f1_label_1": 0.6814159292035399,
+        "precision_label_1": 0.5202702702702703,
+        "predicted_label_1_count": 296,
+        "recall_label_1": 0.9871794871794872,
+        "threshold": 0.5
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.7
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.8
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.9
+      }
+    ]
+  }
+}

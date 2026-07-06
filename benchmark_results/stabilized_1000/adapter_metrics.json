@@ -1,0 +1,149 @@
+{
+  "accuracy": 0.5766666666666667,
+  "adapter_dir": "/Users/marcinszychowski/PEFT_experiment1/lora-esm2-adapter",
+  "average_predicted_confidence": 0.5352063775062561,
+  "balanced_accuracy": 0.5894764957264957,
+  "batch_size": 2,
+  "benchmark_offset": 1000,
+  "benchmark_size": 300,
+  "confusion_matrix": {
+    "false_negative": 114,
+    "false_positive": 13,
+    "true_negative": 131,
+    "true_positive": 42
+  },
+  "dataset_name": "dmedinaortiz92/protein_solubility_class",
+  "device": "mps",
+  "elapsed_seconds": 37.30506341700675,
+  "examples_per_second": 8.041803779999341,
+  "f1_label_1": 0.3981042654028436,
+  "label_counts": {
+    "0": 144,
+    "1": 156
+  },
+  "max_seq_length": 256,
+  "mode": "adapter",
+  "model_name": "facebook/esm2_t30_150M_UR50D",
+  "num_examples": 300,
+  "precision_label_1": 0.7636363636363637,
+  "probability_diagnostics": {
+    "label_1_probability": {
+      "count_above_0_25": 300,
+      "count_above_0_50": 55,
+      "count_above_0_75": 0,
+      "max": 0.5584450960159302,
+      "mean": 0.471992552280426,
+      "min": 0.36910516023635864,
+      "p05": 0.42570930570363996,
+      "p25": 0.44943179190158844,
+      "p50": 0.4687272161245346,
+      "p75": 0.4914049655199051,
+      "p95": 0.5304498046636581
+    }
+  },
+  "recall_label_1": 0.2692307692307692,
+  "seed": 42,
+  "threshold_sweep": {
+    "best_balanced_accuracy": {
+      "accuracy": 0.5766666666666667,
+      "balanced_accuracy": 0.5894764957264957,
+      "f1_label_1": 0.3981042654028436,
+      "precision_label_1": 0.7636363636363637,
+      "predicted_label_1_count": 55,
+      "recall_label_1": 0.2692307692307692,
+      "threshold": 0.5
+    },
+    "best_f1": {
+      "accuracy": 0.52,
+      "balanced_accuracy": 0.5,
+      "f1_label_1": 0.6842105263157895,
+      "precision_label_1": 0.52,
+      "predicted_label_1_count": 300,
+      "recall_label_1": 1.0,
+      "threshold": 0.1
+    },
+    "thresholds": [
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.6842105263157895,
+        "precision_label_1": 0.52,
+        "predicted_label_1_count": 300,
+        "recall_label_1": 1.0,
+        "threshold": 0.1
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.6842105263157895,
+        "precision_label_1": 0.52,
+        "predicted_label_1_count": 300,
+        "recall_label_1": 1.0,
+        "threshold": 0.2
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.6842105263157895,
+        "precision_label_1": 0.52,
+        "predicted_label_1_count": 300,
+        "recall_label_1": 1.0,
+        "threshold": 0.3
+      },
+      {
+        "accuracy": 0.52,
+        "balanced_accuracy": 0.500267094017094,
+        "f1_label_1": 0.6828193832599119,
+        "precision_label_1": 0.5201342281879194,
+        "predicted_label_1_count": 298,
+        "recall_label_1": 0.9935897435897436,
+        "threshold": 0.4
+      },
+      {
+        "accuracy": 0.5766666666666667,
+        "balanced_accuracy": 0.5894764957264957,
+        "f1_label_1": 0.3981042654028436,
+        "precision_label_1": 0.7636363636363637,
+        "predicted_label_1_count": 55,
+        "recall_label_1": 0.2692307692307692,
+        "threshold": 0.5
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.7
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.8
+      },
+      {
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.5,
+        "f1_label_1": 0.0,
+        "precision_label_1": 0.0,
+        "predicted_label_1_count": 0,
+        "recall_label_1": 0.0,
+        "threshold": 0.9
+      }
+    ]
+  }
+}

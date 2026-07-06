@@ -1,0 +1,31 @@
+{
+  "accuracy": 0.575,
+  "adapter_dir": "/Users/marcinszychowski/PEFT_experiment1/lora-esm2-adapter",
+  "average_predicted_confidence": 0.574775755405426,
+  "balanced_accuracy": 0.5338743824982357,
+  "batch_size": 2,
+  "benchmark_offset": 200,
+  "benchmark_size": 200,
+  "confusion_matrix": {
+    "false_negative": 84,
+    "false_positive": 1,
+    "true_negative": 108,
+    "true_positive": 7
+  },
+  "dataset_name": "dmedinaortiz92/protein_solubility_class",
+  "device": "mps",
+  "elapsed_seconds": 24.958560250001028,
+  "examples_per_second": 8.013282737332245,
+  "f1_label_1": 0.14141414141414144,
+  "label_counts": {
+    "0": 109,
+    "1": 91
+  },
+  "max_seq_length": 256,
+  "mode": "adapter",
+  "model_name": "facebook/esm2_t30_150M_UR50D",
+  "num_examples": 200,
+  "precision_label_1": 0.875,
+  "recall_label_1": 0.07692307692307693,
+  "seed": 42
+}

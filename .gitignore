@@ -1,0 +1,25 @@
+# Local Python environments
+PEFT/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Cursor local workspace state
+.cursor/
+
+# Hugging Face / ML generated artifacts
+esm2-lora-training-output/
+lora-esm2-adapter/
+lora-esm2-adapter-exp5-w1_25/
+lora-esm2-adapter-exp5-w1_00/
+lora-esm2-adapter-exp5-w1_50/
+lora-esm2-adapter-exp5-w2_00/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# macOS/editor noise
+.DS_Store
+
