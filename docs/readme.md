@@ -2,7 +2,7 @@
 
 This project explores local Parameter-Efficient Fine-Tuning (PEFT) of a protein language model on an Apple Silicon Mac. The goal is to adapt a general biological foundation model to a practical binary protein sequence classification task while keeping memory and runtime manageable.
 
-For detailed execution commands, see [`runbook.md`](runbook.md). For full experiment logs and results, see [`experiment-history.md`](experiment-history.md). For script-level details, see [`programs.md`](programs.md).
+For reusable model/dataset selection and PEFT training guidance, see [`peft-model-dataset-selection-and-training-guide.md`](peft-model-dataset-selection-and-training-guide.md). For detailed execution commands, see [`runbook.md`](runbook.md). For full experiment logs and results, see [`experiment-history.md`](experiment-history.md). For script-level details, see [`programs.md`](programs.md).
 
 ## What We Are Fine-Tuning
 
